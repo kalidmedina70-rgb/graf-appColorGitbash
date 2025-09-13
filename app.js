@@ -1,3 +1,4 @@
+HEAD
 // Clamp
 const clamp255 = (n) => Math.max(0, Math.min(255, Number(n) || 0));
 
@@ -125,5 +126,6 @@ copyRgb.addEventListener("click", () => copyToClipboard(rgbOutput.value, copyRgb
 
 // Inicializar
 updateUI();
+
 
 

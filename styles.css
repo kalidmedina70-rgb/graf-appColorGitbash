@@ -1,3 +1,4 @@
+HEAD
 /* Fondo general con gradiente */
 body {
   min-height: 100vh;
@@ -75,4 +76,5 @@ input[readonly] {
   font-weight: 600;
   color: #495057;
 }
+
 
